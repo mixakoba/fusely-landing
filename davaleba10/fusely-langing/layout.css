@@ -1,0 +1,25 @@
+.wide-container {
+    width: 1180px;
+}
+
+@media (max-width: 1280px) {
+    .wide-container {
+        width: 1000px;
+    }
+}
+
+@media (max-width: 1168px) {
+    .wide-container {
+        width: 900px;
+    }
+}
+
+@media {max-width:960px} {
+    .wide-container {
+        width: auto;
+        padding:0 40px;
+    }
+}
+.container {
+    width: 900px;
+}
